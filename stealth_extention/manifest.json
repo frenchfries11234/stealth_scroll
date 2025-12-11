@@ -1,0 +1,19 @@
+{
+    "manifest_version": 3,
+    "name": "Stealth Feed",
+    "version": "0.4",
+    "description": "Render certain sites in a fake code editor.",
+    "permissions": [
+        "scripting",
+        "activeTab",
+        "tabs",
+        "storage"
+    ],
+    "host_permissions": [
+        "*://*.reddit.com/*"
+    ],
+    "action": {
+        "default_popup": "popup.html",
+        "default_title": "Stealth Feed"
+    }
+}

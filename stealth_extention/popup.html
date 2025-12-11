@@ -1,0 +1,65 @@
+<!doctype html>
+<html>
+
+<head>
+    <meta charset="utf-8" />
+    <title>Stealth Feed</title>
+    <style>
+        body {
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+            margin: 0;
+            padding: 10px;
+            width: 220px;
+        }
+
+        h1 {
+            margin: 0 0 8px;
+            font-size: 14px;
+        }
+
+        label {
+            display: block;
+            font-size: 12px;
+            margin-bottom: 4px;
+        }
+
+        select {
+            width: 100%;
+            padding: 4px;
+            margin-bottom: 8px;
+            font-size: 12px;
+        }
+
+        button {
+            width: 100%;
+            padding: 6px 8px;
+            font-size: 13px;
+            cursor: pointer;
+        }
+
+        #status {
+            margin-top: 8px;
+            font-size: 11px;
+            color: #555;
+            min-height: 14px;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>Stealth Feed</h1>
+
+    <label for="skinSelect">Editor skin</label>
+    <select id="skinSelect">
+        <option value="vsc">VS Code</option>
+        <option value="intellij">IntelliJ IDEA</option>
+        <option value="pycharm">PyCharm</option>
+    </select>
+
+    <button id="applyBtn">Apply skin to this tab</button>
+    <div id="status"></div>
+
+    <script src="popup.js"></script>
+</body>
+
+</html>
